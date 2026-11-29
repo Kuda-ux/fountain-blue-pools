@@ -19,7 +19,7 @@ export default function Contact() {
     e.preventDefault()
     const text = `Hello, my name is ${formData.name}.%0A%0APhone: ${formData.phone}%0AService Needed: ${formData.service}%0A%0AMessage: ${formData.message}`
     window.open(
-      `https://wa.me/263780292970?text=${encodeURIComponent(`Hello, my name is ${formData.name}.\n\nPhone: ${formData.phone}\nService Needed: ${formData.service}\n\nMessage: ${formData.message}`)}`,
+      `https://wa.me/263784935331?text=${encodeURIComponent(`Hello, my name is ${formData.name}.\n\nPhone: ${formData.phone}\nService Needed: ${formData.service}\n\nMessage: ${formData.message}`)}`,
       '_blank'
     )
     setSubmitted(true)
@@ -30,7 +30,7 @@ export default function Contact() {
     <>
       <SEO
         title="Contact Us - Get a Free Pool Quote"
-        description="Contact Fountain Blue Pools for a free quote on swimming pool construction, repairs, and maintenance in Zimbabwe. Call +263 780 292 970 or WhatsApp us today!"
+        description="Contact Fountain Blue Pools for a free quote on swimming pool construction, repairs, and maintenance in Zimbabwe. Call +263 784 935 331 or WhatsApp us today!"
         keywords="contact fountain blue pools, pool quote Zimbabwe, swimming pool consultation, pool builders contact"
         path="/contact"
       />
@@ -89,26 +89,10 @@ export default function Contact() {
                   <div>
                     <h4 className="font-display font-semibold text-charcoal text-sm mb-1">WhatsApp / Phone</h4>
                     <a
-                      href="tel:+263780292970"
+                      href="tel:+263784935331"
                       className="text-charcoal/60 hover:text-deep-blue text-sm transition-colors duration-300 block"
                     >
-                      +263 780 292 970
-                    </a>
-                  </div>
-                </div>
-
-                {/* Additional Phone */}
-                <div className="flex items-start gap-4">
-                  <div className="w-12 h-12 rounded-xl bg-gradient-to-br from-deep-blue to-pool-blue flex items-center justify-center text-white shrink-0 shadow-lg shadow-deep-blue/20">
-                    <Phone size={20} />
-                  </div>
-                  <div>
-                    <h4 className="font-display font-semibold text-charcoal text-sm mb-1">Additional Phone</h4>
-                    <a
-                      href="tel:+263777776088"
-                      className="text-charcoal/60 hover:text-deep-blue text-sm transition-colors duration-300 block"
-                    >
-                      +263 777 776 088
+                      +263 784 935 331
                     </a>
                   </div>
                 </div>
@@ -132,7 +116,7 @@ export default function Contact() {
                   Send us a message directly on WhatsApp for a quick response.
                 </p>
                 <a
-                  href="https://wa.me/263780292970?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
+                  href="https://wa.me/263784935331?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-6 py-3 rounded-xl text-sm font-bold transition-all duration-300 shadow-md hover:shadow-lg"

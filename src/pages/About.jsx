@@ -100,7 +100,7 @@ export default function About() {
 
               <div className="mt-8">
                 <a
-                  href="https://wa.me/263780292970?text=Hello%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20pool%20services."
+                  href="https://wa.me/263784935331?text=Hello%2C%20I%20would%20like%20to%20learn%20more%20about%20your%20pool%20services."
                   target="_blank"
                   rel="noopener noreferrer"
                   className="group inline-flex items-center gap-2 bg-deep-blue hover:bg-deep-blue/90 text-white px-6 py-3.5 rounded-xl text-sm font-bold transition-all duration-300 shadow-lg shadow-deep-blue/25 hover:shadow-xl hover:-translate-y-0.5"
@@ -224,7 +224,7 @@ export default function About() {
             Whether it&apos;s a new build, renovation, or repair — contact us today and let&apos;s discuss how we can help.
           </p>
           <a
-            href="https://wa.me/263780292970?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20pool%20project."
+            href="https://wa.me/263784935331?text=Hello%2C%20I%20would%20like%20to%20discuss%20a%20pool%20project."
             target="_blank"
             rel="noopener noreferrer"
             className="group inline-flex items-center gap-2 bg-gradient-to-r from-pool-blue to-cyan-400 hover:from-cyan-400 hover:to-pool-blue text-charcoal px-8 py-4 rounded-xl text-base font-bold transition-all duration-300 shadow-lg shadow-pool-blue/25 hover:shadow-xl hover:-translate-y-0.5"

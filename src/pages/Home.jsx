@@ -115,7 +115,7 @@ export default function Home() {
             {/* CTA Buttons */}
             <div className="flex flex-col sm:flex-row gap-4 mb-12">
               <a
-                href="https://wa.me/263780292970?text=Hello%2C%20I%20would%20like%20to%20get%20a%20quote%20for%20pool%20services."
+                href="https://wa.me/263784935331?text=Hello%2C%20I%20would%20like%20to%20get%20a%20quote%20for%20pool%20services."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group inline-flex items-center justify-center gap-2 bg-pool-blue hover:bg-cyan-400 text-charcoal px-7 py-4 rounded-xl text-base font-bold transition-all duration-300 shadow-lg shadow-pool-blue/25 hover:shadow-xl hover:-translate-y-0.5"
@@ -362,7 +362,7 @@ export default function Home() {
           </p>
           <div className="flex flex-col sm:flex-row gap-4 justify-center">
             <a
-              href="https://wa.me/263780292970?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20pool%20services."
+              href="https://wa.me/263784935331?text=Hello%2C%20I%20would%20like%20to%20request%20a%20quote%20for%20pool%20services."
               target="_blank"
               rel="noopener noreferrer"
               className="group inline-flex items-center justify-center gap-2 bg-gradient-to-r from-pool-blue to-cyan-400 hover:from-cyan-400 hover:to-pool-blue text-charcoal px-8 py-4 rounded-xl text-base font-bold transition-all duration-300 shadow-lg shadow-pool-blue/25 hover:shadow-xl hover:-translate-y-0.5"

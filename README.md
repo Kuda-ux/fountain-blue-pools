@@ -21,8 +21,7 @@ Premium swimming pool construction, repairs, and renovations website for Fountai
 
 ## 📞 Contact
 
-- **WhatsApp:** +263 780 292 970
-- **Phone:** +263 777 776 088
+- **WhatsApp / Phone:** +263 784 935 331
 - **Location:** Maphisa, Zimbabwe
 
 ## 🚀 Getting Started

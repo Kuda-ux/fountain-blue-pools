@@ -92,16 +92,16 @@ export default function Navbar() {
             {/* Desktop CTA */}
             <div className="hidden lg:flex items-center gap-4">
               <a
-                href="tel:+263780292970"
+                href="tel:+263784935331"
                 className={`flex items-center gap-2 text-sm font-medium transition-colors ${
                   scrolled ? 'text-gray-600 hover:text-deep-blue' : 'text-white/90 hover:text-white'
                 }`}
               >
                 <Phone size={16} />
-                <span>+263 780 292 970</span>
+                <span>+263 784 935 331</span>
               </a>
               <a
-                href="https://wa.me/263780292970?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
+                href="https://wa.me/263784935331?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-pool-blue hover:bg-deep-blue text-white px-5 py-2.5 rounded-lg text-sm font-semibold transition-all duration-200 shadow-sm hover:shadow-md"
@@ -172,14 +172,14 @@ export default function Navbar() {
         {/* Mobile Menu Footer */}
         <div className="absolute bottom-0 left-0 right-0 p-4 border-t border-gray-100 bg-gray-50 space-y-3">
           <a
-            href="tel:+263780292970"
+            href="tel:+263784935331"
             className="flex items-center gap-3 px-4 py-3 text-gray-700 hover:text-deep-blue rounded-lg hover:bg-white transition-colors"
           >
             <Phone size={18} />
-            <span className="font-medium">+263 780 292 970</span>
+            <span className="font-medium">+263 784 935 331</span>
           </a>
           <a
-            href="https://wa.me/263780292970?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
+            href="https://wa.me/263784935331?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
             target="_blank"
             rel="noopener noreferrer"
             className="flex items-center justify-center gap-2 w-full bg-green-500 hover:bg-green-600 text-white py-3.5 rounded-xl text-base font-semibold shadow-sm transition-colors"

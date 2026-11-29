@@ -16,11 +16,11 @@ const faqData = [
   },
   {
     keywords: ['location', 'where', 'address', 'based', 'area', 'zimbabwe'],
-    response: "We are based in Maphisa, Zimbabwe, and we serve clients across the region. We're happy to discuss your project location and travel requirements.\n\nContact us:\n📞 +263 780 292 970\n📞 +263 777 776 088"
+    response: "We are based in Maphisa, Zimbabwe, and we serve clients across the region. We're happy to discuss your project location and travel requirements.\n\nContact us:\n📞 +263 784 935 331\n💬 WhatsApp: +263 784 935 331"
   },
   {
     keywords: ['contact', 'phone', 'call', 'reach', 'number'],
-    response: "You can reach us through:\n\n📞 Phone: +263 780 292 970\n📞 Alternative: +263 777 776 088\n💬 WhatsApp: +263 780 292 970\n📍 Location: Maphisa, Zimbabwe\n\nWe're available to answer your questions and provide free quotes!"
+    response: "You can reach us through:\n\n📞 Phone: +263 784 935 331\n💬 WhatsApp: +263 784 935 331\n📍 Location: Maphisa, Zimbabwe\n\nWe're available to answer your questions and provide free quotes!"
   },
   {
     keywords: ['new pool', 'build pool', 'construct', 'construction', 'new swimming'],
@@ -56,7 +56,7 @@ const faqData = [
   },
   {
     keywords: ['whatsapp', 'chat', 'message'],
-    response: "You can reach us directly on WhatsApp at +263 780 292 970. Click the button below to start a conversation with our team!"
+    response: "You can reach us directly on WhatsApp at +263 784 935 331. Click the button below to start a conversation with our team!"
   },
   {
     keywords: ['bye', 'goodbye', 'see you'],
@@ -125,7 +125,7 @@ export default function Chatbot() {
 
   const connectToWhatsApp = () => {
     window.open(
-      'https://wa.me/263780292970?text=Hello%2C%20I%20was%20chatting%20with%20your%20website%20assistant%20and%20would%20like%20more%20information.',
+      'https://wa.me/263784935331?text=Hello%2C%20I%20was%20chatting%20with%20your%20website%20assistant%20and%20would%20like%20more%20information.',
       '_blank'
     )
   }

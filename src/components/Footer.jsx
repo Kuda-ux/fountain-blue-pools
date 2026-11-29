@@ -95,20 +95,11 @@ export default function Footer() {
             <ul className="space-y-4">
               <li>
                 <a
-                  href="tel:+263780292970"
+                  href="tel:+263784935331"
                   className="flex items-start gap-3 text-white/60 hover:text-pool-blue text-sm transition-colors duration-300"
                 >
                   <Phone size={16} className="mt-0.5 shrink-0" />
-                  <span>+263 780 292 970</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="tel:+263777776088"
-                  className="flex items-start gap-3 text-white/60 hover:text-pool-blue text-sm transition-colors duration-300"
-                >
-                  <Phone size={16} className="mt-0.5 shrink-0" />
-                  <span>+263 777 776 088</span>
+                  <span>+263 784 935 331</span>
                 </a>
               </li>
               <li className="flex items-start gap-3 text-white/60 text-sm">
@@ -118,7 +109,7 @@ export default function Footer() {
             </ul>
             <div className="mt-5">
               <a
-                href="https://wa.me/263780292970?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
+                href="https://wa.me/263784935331?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center gap-2 bg-green-500 hover:bg-green-600 text-white px-4 py-2.5 rounded-lg text-sm font-semibold transition-all duration-300"

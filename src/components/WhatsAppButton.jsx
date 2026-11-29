@@ -3,7 +3,7 @@ import { useState } from 'react'
 export default function WhatsAppButton() {
   const [isHovered, setIsHovered] = useState(false)
 
-  const whatsappUrl = "https://wa.me/263780292970?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
+  const whatsappUrl = "https://wa.me/263784935331?text=Hello%2C%20I%20would%20like%20to%20enquire%20about%20your%20pool%20services."
 
   return (
     <div className="fixed bottom-4 right-4 sm:bottom-6 sm:right-6 z-50">
